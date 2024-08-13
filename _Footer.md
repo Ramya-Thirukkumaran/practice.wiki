@@ -1,1 +1,1 @@
-End of the pages
+End of the page
